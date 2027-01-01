@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/37085110/README.md)
+
 # CAPSTONE-1_RadhikaGupta# Zepto SKU-Level Demand Forecast
 
 ## A3: Data-quality log
