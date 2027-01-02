@@ -54,3 +54,37 @@ Cold-start SKUs left out: SKU031, SKU032, SKU033.
 | Sweets | 1 | SKU005 | Rasgulla Tin 1kg | 1582579 | 27.9 |
 | Sweets | 2 | SKU004 | Motichoor Ladoo 500g | 1273620 | 22.5 |
 | Sweets | 3 | SKU002 | Soan Papdi 500g | 1254076 | 22.1 |
+
+## C2: Accuracy (MAPE, lower is better)
+
+| Group | Model | No uplift |
+|---|---|---|
+| Overall | 8.81% | 16.22% |
+| Festive weeks | 10.39% | 28.17% |
+| Non-festive weeks | 7.69% | 7.69% |
+
+Overall: the model's error is 7.41 points lower than the no-uplift forecast.
+
+Festive vs non-festive: the uplift helps in festive weeks, while non-festive results are identical because the multiplier is 1.
+
+| Category | Model | No uplift |
+|---|---|---|
+| Beverages | 7.93% | 11.05% |
+| Diyas & Decor | 10.07% | 20.11% |
+| Dry Fruits | 10.10% | 18.59% |
+| Snacks | 8.70% | 16.27% |
+| Staples | 8.17% | 9.21% |
+| Sweets | 7.92% | 22.10% |
+
+By category: the model beats no uplift in all six, with the biggest gain in Sweets and the smallest in Staples.
+
+## C3: Accuracy band
+
+- Mean relative error (μ): 0.019
+- Standard deviation (s): 0.111
+- Within μ ± 1s: 66.9% (empirical rule: 68%)
+- Within μ ± 2s: 96.9% (empirical rule: 95%)
+- Band: about 0.801 × forecast to 1.238 × forecast
+- Backtest actuals inside the band: 96.7%
+
+Verdict: the errors are close to the empirical rule and the band covered 96.7% of past actuals, though it was built from those same results, so future coverage may be lower.
