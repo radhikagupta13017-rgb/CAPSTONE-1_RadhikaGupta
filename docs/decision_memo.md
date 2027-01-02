@@ -16,7 +16,7 @@ Five highest-value SKUs over four weeks:
 4. Almonds 500g (SKU006): INR 1,938,768
 5. Cashews 500g (SKU007): INR 1,894,293
 
-Backtest average error was 8.81%, against 16.22% for a no-uplift forecast. Why SKUs differ in festival response: cause unknown.
+ Why SKUs differ in festival response: cause unknown.
 
 ## Recommendation
 By 8 October 2025, the category lead orders Diwali-week Diyas & Decor to the upper band (4,633 units) and Sweets to the point forecast (4,434 units), adding Sweets up to 5,488 units only if run-up sales exceed forecast.
