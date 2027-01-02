@@ -31,3 +31,26 @@ Cold start: ['SKU031', 'SKU032', 'SKU033']
 Total for weeks 145 to 148: about 87,707 units, INR 3.50 crore.
 Peak: week 147 (Diwali).
 Cold-start SKUs left out: SKU031, SKU032, SKU033.
+
+## B3: Top 3 SKUs per category by 4-week value
+
+| Category | Rank | SKU | Name | Value (INR) | Share % |
+|---|---|---|---|---|---|
+| Beverages | 1 | SKU025 | Rose Sharbat 750ml | 1009205 | 30.5 |
+| Beverages | 2 | SKU024 | Coconut Water 200ml | 860389 | 26.0 |
+| Beverages | 3 | SKU022 | Filter Coffee 250g | 760681 | 23.0 |
+| Diyas & Decor | 1 | SKU012 | Rangoli Colour Set | 1070670 | 37.1 |
+| Diyas & Decor | 2 | SKU011 | Clay Diya Pack of 12 | 878183 | 30.4 |
+| Diyas & Decor | 3 | SKU015 | Torana Door Hanging | 363876 | 12.6 |
+| Dry Fruits | 1 | SKU006 | Almonds 500g | 1938768 | 24.5 |
+| Dry Fruits | 2 | SKU007 | Cashews 500g | 1894293 | 23.9 |
+| Dry Fruits | 3 | SKU008 | Raisins 500g | 1609152 | 20.3 |
+| Snacks | 1 | SKU016 | Namkeen Mix 400g | 1119986 | 36.6 |
+| Snacks | 2 | SKU020 | Masala Peanuts 200g | 591581 | 19.4 |
+| Snacks | 3 | SKU018 | Chakli 250g | 475725 | 15.6 |
+| Staples | 1 | SKU029 | Sugar 1kg | 3449487 | 28.4 |
+| Staples | 2 | SKU026 | Sunflower Oil 1L | 2982038 | 24.6 |
+| Staples | 3 | SKU030 | Ghee 500ml | 2794611 | 23.0 |
+| Sweets | 1 | SKU005 | Rasgulla Tin 1kg | 1582579 | 27.9 |
+| Sweets | 2 | SKU004 | Motichoor Ladoo 500g | 1273620 | 22.5 |
+| Sweets | 3 | SKU002 | Soan Papdi 500g | 1254076 | 22.1 |
