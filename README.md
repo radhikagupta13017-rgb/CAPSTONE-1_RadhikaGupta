@@ -15,3 +15,19 @@
 - Do I need this column? Yes, it is the demand we are forecasting.
 - What does a blank mean? Sales were not recorded, or an entry error was removed. It does not mean zero sales.
 - Would filling it invent information? Yes. Filling it would create sales figures that were never recorded.
+
+## B2: Four-week forecast (origin week 144)
+
+```
+         forecast_units     value_inr
+week_no                              
+145        17603.729167  6.908891e+06
+146        23751.018024  9.592995e+06
+147        29851.678185  1.222290e+07
+148        16500.801862  6.245979e+06
+Cold start: ['SKU031', 'SKU032', 'SKU033']
+```
+
+Total for weeks 145 to 148: about 87,707 units, INR 3.50 crore.
+Peak: week 147 (Diwali).
+Cold-start SKUs left out: SKU031, SKU032, SKU033.
