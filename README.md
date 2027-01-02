@@ -118,7 +118,7 @@ Verdict: close to the empirical rule, though coverage was measured on the same r
 
 ## Script output
 
-### clean_data.py
+### A1: clean_data.py
 ```
 R1 duplicates before: rows=30374, skus=96, blanks=242
 R1 duplicates after: rows=30324, skus=96, blanks=242
@@ -132,7 +132,7 @@ R5 keep blanks before: rows=30324, skus=33, blanks=254
 R5 keep blanks after: rows=30324, skus=33, blanks=254
 ```
 
-### forecast.py
+### B2 and E3: forecast.py
 ```
 forecast_units     value_inr
 week_no                              
@@ -154,7 +154,7 @@ Cold start: ['SKU031', 'SKU032', 'SKU033']
 2  SKU033        2           304.5  43.133514  Diyas & Decor  244.72  364.28
 ```
 
-### backtest.py
+### C1 to C3: backtest.py
 ```
 C2 overall
  ape_model         8.813493
@@ -179,7 +179,7 @@ within 1s 0.6694444444444444 within 2s 0.9694444444444444
 inside band 0.9666666666666667
 ```
 
-### run_sql.py sql/03_cold_start.sql outputs/cold_start_skus.csv
+### E3(a): run_sql.py sql/03_cold_start.sql outputs/cold_start_skus.csv
 ```
 sku_id  n_weeks
 SKU031        2
